@@ -4,6 +4,6 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 
 * Go to the [Spring Initializer](https://start.spring.io/)
 
-![](../images/Screen_Shot_2021-02-22_at_6.53.03_AM.jpg)
+![](../contacts/images/Screen_Shot_2021-02-22_at_6.53.03_AM.jpg)
 
 
