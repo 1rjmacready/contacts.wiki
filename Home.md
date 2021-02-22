@@ -16,6 +16,6 @@ for f in `ls Screen*`; do
 done
 ```
 
-I have a Mac, this really comes in handhy when you are studying for a certification. I might be watching a course on AWS of something to study for a certification and I'll keep hitting [CMD-SHIFT-4] and generating a bunch of screen shots. I run the script above after I go through a section, I upload the images and then just paste the generated markdown for all the images and paste them in a wiki page and I can study on the train ride into town. 
+I have a Mac, this really comes in handy when you are studying for a certification. I might be watching a course on AWS, maybe something to study for a certification and I'll keep hitting [CMD-SHIFT-4] and generating a bunch of screen shots (on Mac, default name for screen shots start with `Screen Shot`) . I run the script above after I go through a section, I upload the images and then just paste the generated markdown for all the images and paste them in a wiki page and I can study on the train ride into town. 
 
 
