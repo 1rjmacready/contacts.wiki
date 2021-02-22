@@ -1,9 +1,21 @@
-This is an exercise in learning. How can you learn a new technology and benefit from those learnings months or years from now. Years might be a stretch (especially with front-end technologies), but I can say that the practices I will be showing you have been helpful to me. 
+This is an exercise in learning. How can you learn a new technology and benefit from those learnings months or years from now. Years might be a stretch (especially with front-end technologies), but I can say that the practices I will be showing you have been very helpful to me. 
 
-I'll be building a spring boot app and documenting it so I can remember what I did. When I am learning something new, I like to create a private repo in github, do an online course or whatever and document it in my own words. Here is a sample for Spring Boot.
+I'll be building a spring boot app and documenting it so I can remember what I did. When I am learning something new (online course, certification study, etc...), I like to create a private repo in GitHub. Here is a sample for learning a little Spring Boot.
 
-* Go to the [Spring Initializer](https://start.spring.io/)
+* Go to the [Spring Initializer](https://start.spring.io/) and select the following fields
 
-![](../contacts/images/Screen_Shot_2021-02-22_at_6.53.03_AM.jpg)
+![](https://github.com/1rjmacready/contacts/blob/main/images/Screen_Shot_2021-02-22_at_6.53.03_AM.jpg)
+
+Note: the image above was generated with the following script:
+```
+#!/bin/bash
+for f in *\ *; do mv "$f" "${f// /_}"; done
+
+for f in `ls Screen*`; do
+  echo "![](https://github.com/1rjmacready/contacts/blob/main/images/$f)"
+done
+```
+
+I have a Mac, this really comes in handhy when you are studying for a certification. I might be watching a course on AWS of something to study for a certification and I'll keep hitting [CMD-SHIFT-4] and generating a bunch of screen shots. I run the script above after I go through a section, I upload the images and then just paste the generated markdown for all the images and paste them in a wiki page and I can study on the train ride into town. 
 
 
