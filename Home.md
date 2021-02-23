@@ -21,5 +21,7 @@ I have a Mac, this really comes in handy when you are studying for a certificati
 Let's keep going lets add a dependency to [lombok](https://projectlombok.org/) to [build.gradle](https://github.com/1rjmacready/contacts/commit/685b3ac2cadc7d584f345caf27878a915e714214). This library allows us to avoid a bit of code (constructors, getters, setters, etc...) with the use of annotations. 
 
 * Create a populated 'Contacts' [table, repository, and model](https://github.com/1rjmacready/contacts/commit/54e7a36d5ff51e6a3f366b801121c2bc9ca51165)
+* Now you have not created any REST endpoints but you can start up the application and access your [in-memory database](http://localhost:8080/h2-console)
+![](https://github.com/1rjmacready/contacts/blob/main/images/Screen_Shot_2021-02-22_at_6.53.00_PM.jpg)
 
 
