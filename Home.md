@@ -18,4 +18,6 @@ done
 
 I have a Mac, this really comes in handy when you are studying for a certification. I might be watching a course on AWS, maybe something to study for a certification and I'll keep hitting [CMD-SHIFT-4] and generating a bunch of screen shots (on Mac, default name for screen shots start with `Screen Shot`). I run the script above after I go through a section, I upload the images and then just paste the generated markdown for all the images and paste them in a wiki page and I can study on the train ride into town. If you are doing screenshots from acloudguru, pluralsite, etc.., this repository must be private since those images are not yours to share with others.
 
+Let's keep going lets add a dependency to [lombok](https://projectlombok.org/) to [build.gradle](https://github.com/1rjmacready/contacts/commit/685b3ac2cadc7d584f345caf27878a915e714214). This library allows us to avoid a bit of code (constructors, getters, setters, etc...) with the use of annotations. 
+
 
