@@ -6,7 +6,7 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 
 ![](https://github.com/1rjmacready/contacts/blob/main/images/Screen_Shot_2021-02-22_at_6.53.03_AM.jpg)
 
-Note: the mark-up for the imageimage above was generated with the following script:
+Note: the mark-up for the image above was generated with the following script (it is good to know a bit of scripting):
 ```
 #!/bin/bash
 for f in *\ *; do mv "$f" "${f// /_}"; done
