@@ -9,6 +9,7 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 Note: the mark-up for the image above was generated with the following script (it is good to know a bit of scripting):
 ```
 #!/bin/bash
+# replaces spaces with underscores from the file names in the current directory
 for f in *\ *; do mv "$f" "${f// /_}"; done
 
 for f in `ls Screen*`; do
