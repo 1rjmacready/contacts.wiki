@@ -20,4 +20,6 @@ I have a Mac, this really comes in handy when you are studying for a certificati
 
 Let's keep going lets add a dependency to [lombok](https://projectlombok.org/) to [build.gradle](https://github.com/1rjmacready/contacts/commit/685b3ac2cadc7d584f345caf27878a915e714214). This library allows us to avoid a bit of code (constructors, getters, setters, etc...) with the use of annotations. 
 
+* Create a populated 'Contacts' [table, repository, and model](https://github.com/1rjmacready/contacts/commit/54e7a36d5ff51e6a3f366b801121c2bc9ca51165)
+
 
