@@ -3,3 +3,4 @@ This is an exercise in learning. How can you learn a new technology and benefit 
 I'll be building a spring boot app and documenting it so I can remember what I did. When I am learning something new (online course, certification study, etc...), I like to create a private repo in GitHub. Here is a sample for learning a little Spring Boot.
 
 * Let's create the [app](create-app)
+* Modify the app and start [coding](start-coding)
