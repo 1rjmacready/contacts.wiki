@@ -21,4 +21,4 @@ Now, I'd like to talk about this line in the new test
 ```
 when(repository.save(any(ContactRecord.class))).thenReturn(record);
 ```
-It is important that when we call the `save(Contact)` method on the service that all the fields from the Contact should be transferred to the ContactRecord. We can take the Contact that is passed in to the `save` method and change values to anything we want and the test will still pass. Any time I see one of the `any` methods from the Mockito library, I see a lazy developer trying to ensure they get the appropriate code coverage. If I can modify an object passed into a method and the test still passes, that test sucks.
+It is important that when we call the `save(Contact)` method on the service that all the fields from the Contact should be transferred to the ContactRecord. We can take the Contact that is passed in to the `save` method and change values to anything we want and the test will still pass. Any time I see one of the `any` methods from the Mockito library, I a developer that is just trying to get the appropriate code coverage. If I can modify an object passed into a method and the test still passes, that test sucks.
