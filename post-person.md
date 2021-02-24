@@ -25,4 +25,6 @@ It is important that when we call the `save(Contact)` method on the service that
 
 Update the code so it uses an [ArgumentMatcher](https://github.com/1rjmacready/contacts/commit/5a579784d2fd655738caa4b68a58fb7af85f1e9a). When I analyzed the code, it reminded me I could convert the ArgumentMatcher to a lambda expression.
 
+This updated test verifies all fields on the Contact are copied to the ContactRecord
+
 [Home](https://github.com/1rjmacready/contacts/wiki)
