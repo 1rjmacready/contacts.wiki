@@ -4,3 +4,4 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 
 * Let's create the [app](create-app)
 * Modify the app and start [coding](start-coding)
+* Download [Postman](https://www.postman.com/downloads/) and lets hit the [/persons](get-person) endpoint
