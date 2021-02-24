@@ -16,3 +16,9 @@ Note that this endpoint will not work because we have not implemented the `save`
 
 * Now implement the [save method](https://github.com/1rjmacready/contacts/commit/b51ef35fa77536d68e9c762af38851240901b7c4) and test
 * After I add the appropriate [annotations](https://github.com/1rjmacready/contacts/commit/18b388e5f7cfffdf53330ef2f254e1899b90f0e1) to the controller, our POST method works in Postman.
+
+Now, I'd like to talk about this line in the new test
+```
+when(repository.save(any(ContactRecord.class))).thenReturn(record);
+```
+It is important that when we call the `save(Contact)` method on the service that all the fields from the Contact should be transferred to the ContactRecord. We can take the Contact that is passed in to the `save` method and change values to anything we want and the test will still pass. Any time I see one of the `any` methods from the Mockito library, I see a lazy developer trying to ensure they get the appropriate code coverage. If I can modify an object passed into a method and the test still passes, that test sucks.
