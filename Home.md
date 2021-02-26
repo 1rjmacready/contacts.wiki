@@ -8,3 +8,4 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 * Build a POST request to [/persons](post-person) endpoint
 * Validate user input
   * Update build.gradle and add and test the [Contact model](https://github.com/1rjmacready/contacts/commit/4a041d020cfa0bbaedccf13e1efcc51335ba4d4c)
+    * The regular expressions are not the best, just examples. Master [Regular Expressions](https://www.amazon.com/Mastering-Regular-Expressions-Jeffrey-Friedl/dp/0596528124/ref=sr_1_1?dchild=1&keywords=regular+expressions&qid=1614309084&sr=8-1) and you will be a hero in whatever language you are coding. 
