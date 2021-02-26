@@ -6,3 +6,5 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 * Modify the app and start [coding](start-coding)
 * Download [Postman](https://www.postman.com/downloads/) and lets hit the [/persons](get-person) endpoint
 * Build a POST request to [/persons](post-person) endpoint
+* Validate user input
+  * Update build.gradle and add and test the [Contact model](https://github.com/1rjmacready/contacts/commit/4a041d020cfa0bbaedccf13e1efcc51335ba4d4c)
