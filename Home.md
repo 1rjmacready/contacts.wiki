@@ -16,6 +16,6 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 
 #### Testing Notes
 The unit tests located in `src/test/java` are meant to run fast. We have one test that is more like an integration test. The ContactsApplicationTests is a test that makes sure everything is wired up properly and starts up the database. An integration test officially tests the application as it goes against actual dependent services, such as the database in our example. We are going to be adding some tests that hit our controller's endpoints. 
-* Let's create a new test folder for [integration tests](https://github.com/1rjmacready/contacts/commit/367ae4707fd6884ec7ba9111be1c2d959cc7c881) and move the ContactsApplicationTests there.
+* Let's create a new test folder for [integration tests](https://github.com/1rjmacready/contacts/commit/367ae4707fd6884ec7ba9111be1c2d959cc7c881) and move the ContactsApplicationTests there. Also, note the updated annotations for JUnit5. 
 
 
