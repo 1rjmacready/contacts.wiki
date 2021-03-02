@@ -12,3 +12,4 @@ I'll be building a spring boot app and documenting it so I can remember what I d
   * Update the POST method with the [@Valid](https://github.com/1rjmacready/contacts/commit/3cd49991712295f8c6f52badcf923bd85c04af01) annotation so the Contact will be validated.
   * Check it out in [Postman](post-validation)
   * The response from Postman was terrible, lets build an [ExceptionHandler](https://github.com/1rjmacready/contacts/commit/54233c90463b3e8ee7f687a3cf9caee5166bd24d) and see how it look [now](post-validation-improved)
+* Added get and delete [endpoints](https://github.com/1rjmacready/contacts/commit/48e9e3cbd0e64d6e525f83b16bf6257b19a2106c) and did a bit of clean-up.
