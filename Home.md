@@ -14,4 +14,8 @@ I'll be building a spring boot app and documenting it so I can remember what I d
   * The response from Postman was terrible, lets build an [ExceptionHandler](https://github.com/1rjmacready/contacts/commit/54233c90463b3e8ee7f687a3cf9caee5166bd24d) and see how it look [now](post-validation-improved)
 * Added get and delete [endpoints](https://github.com/1rjmacready/contacts/commit/48e9e3cbd0e64d6e525f83b16bf6257b19a2106c) and did a bit of clean-up.
 
+#### Testing Notes
+The unit tests located in `src/test/java` are meant to run fast. We have one test that is more like an integration test. The ContactsApplicationTests is a test that makes sure everything is wired up properly and starts up the database. An integration test officially tests the application as it goes against actual dependent services, such as the database in our example. We are going to be adding some tests that hit our controller's endpoints. 
+* Let's create a new test folder for [integration tests](https://github.com/1rjmacready/contacts/commit/367ae4707fd6884ec7ba9111be1c2d959cc7c881) and move the ContactsApplicationTests there.
+
 
