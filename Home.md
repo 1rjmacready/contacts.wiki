@@ -2,6 +2,11 @@ This is an exercise in learning. How can you learn a new technology and benefit 
 
 I'll be building a spring boot app and documenting it so I can remember what I did. When I am learning something new (online course, certification study, etc...), I like to create a private repo in GitHub. Here is a sample for learning a little Spring Boot.
 
+My computer set-up
+* Mac OS Catalina
+* java version "1.8.0_171"
+* Intellij IDEA 2020.3.2 (Ultimate Edition)
+
 * Let's create the [app](create-app)
 * Modify the app and start [coding](start-coding)
 * Download [Postman](https://www.postman.com/downloads/) and lets hit the [/persons](get-person) endpoint
