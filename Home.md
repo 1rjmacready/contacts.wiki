@@ -31,4 +31,25 @@ The unit tests located in `src/test/java` are meant to run fast. We have one tes
 * Add the [rest-assured](https://github.com/rest-assured/rest-assured/wiki/GettingStarted) libraries to the project and write an integration test for the [GET /contacts](https://github.com/1rjmacready/contacts/commit/c4c7cb2ff0d58655e3b837b27df538be25cd4e46) endpoint. 
 * Add [tests](https://github.com/1rjmacready/contacts/commit/a037d467ca647893e119c975eae4a377183ab74c) for `GET /contacts/1`, 'POST /contacts' and `DELETE /contacts/5'.
 
+#### Health
+Programming by nature is a very inactive vocation. Take steps to get healthy and stay healthy. Here is a great [book](https://www.amazon.com/New-Fit-Fat-Covert-Bailey/dp/0395585643/ref=pd_lpo_14_img_1/139-5712436-8351666?_encoding=UTF8&pd_rd_i=0395585643&pd_rd_r=fff01c5b-838b-4662-83cc-cf85612ad60f&pd_rd_w=qQGwz&pd_rd_wg=KD5fw&pf_rd_p=16b28406-aa34-451d-8a2e-b3930ada000c&pf_rd_r=EBHW3JPF3704EBN984YC&psc=1&refRID=EBHW3JPF3704EBN984YC). The premise is using heart rate to gauge exercise effort. This book is ancient but still relevant. 
+
+When you feel that you get to a point that feels healthy to you, establish a set point for yourself so when it is exceeded, you know you need to take action. 
+
+Example: In general the more a person weighs, the fewer pull-ups that person can do. For me, if I cannot do a certain amount of pull-ups, I know I need to do more aerobic exercise and/or lower the [candy and chips]/[real food] ratio. 
+
+Good aerobic exercises:
+* Walking and/or Running
+* Jumping Rope (perhaps jump for a minute, walk for five min, repeat)
+
+Good Strength exercises:
+* Push-ups
+* Pull-ups
+
+Keep a good sense of balance. Use a slant board, positioning a single foot pointing up, left, and right. Maintaining your balance in these positions is really good for strengthing your core. 
+
+Possible ways to minimize carpal tunnel syndrome
+* Switch mouse hands
+* Do the strenth exercises noted above; if you can't do a pull-up, just hang on the bar as long as you can
+
 
