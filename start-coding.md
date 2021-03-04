@@ -6,7 +6,7 @@ Let's keep going lets add a dependency to [lombok](https://projectlombok.org/) t
 * Create a [service interface](https://github.com/1rjmacready/contacts/commit/fb2281efbbec9e35495da3647cc805330aad7ad0) that will be used by a controller.
 * Create a [test & controller](https://github.com/1rjmacready/contacts/commit/2979ac764ce835f815f8f614d4c814894877a7bd) 
   * Note: there is not a service implementation. With test driven development, you can start writing a test for a controller and say, we'll need a ContactService (which I would normally create when coding the controller) and it should have a `getAll` method that will return a `List<Contact>', we don't need to worry about how it gets the Contacts, we'll code that later. 
-* When you check-in code, be sure to Analyze -> Inspect Code it so you can check in the highest quality code.
+* When you check-in code, be sure to Analyze -> Inspect Code and address the issues so you can check in the highest quality code.
 ![](https://github.com/1rjmacready/contacts/blob/main/images/Screen_Shot_2021-02-23_at_7.05.27_PM.jpg)
 * Test and implement the [DatabaseContactService](https://github.com/1rjmacready/contacts/commit/c3d9d56cf30ea4b31366a6e3c66bcccf14ce05b0)
 
