@@ -21,7 +21,7 @@ Now, I'd like to talk about this line in the new test
 ```
 when(repository.save(any(ContactRecord.class))).thenReturn(record);
 ```
-It is important that when we call the `save(Contact)` method on the service that all the fields from the Contact should be transferred to the ContactRecord. We can take the Contact that is passed in to the `save` method and change values to anything we want and the test will still pass. When I see one of the `any` methods from the Mockito library, either the developer may not be familiar with what is available in Mockito or one that is just trying to get the appropriate code coverage. If I can modify an object passed into a method and the test still passes, that test sucks.
+It is important that when we call the `save(Contact)` method on the service that all the fields from the Contact should be transferred to the ContactRecord. We can take the Contact that is passed in to the `save` method and change values to anything we want and the test will still pass. When I see one of the `any` methods from the Mockito library, either the developer may not be familiar with what is available in Mockito or they may be more concerned with code coverage than a good test. If I can modify an object passed into a method and the test still passes, that test sucks.
 
 Update the code so it uses an [ArgumentMatcher](https://github.com/1rjmacready/contacts/commit/5a579784d2fd655738caa4b68a58fb7af85f1e9a). When I analyzed the code, it reminded me I could convert the ArgumentMatcher to a lambda expression.
 
