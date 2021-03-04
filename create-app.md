@@ -2,11 +2,11 @@
 
 ![](https://github.com/1rjmacready/contacts/blob/main/images/Screen_Shot_2021-02-22_at_6.53.03_AM.jpg)
 
-Note: the mark-up for the image above
+Note: the wiki mark-up for the image above is
 
 `![](https://github.com/1rjmacready/contacts/blob/main/images/Screen_Shot_2021-02-22_at_6.53.03_AM.jpg)` 
 
-was generated with the following script (it is good to know a bit of scripting):
+and it was generated with the following script:
 ```
 #!/bin/bash
 # replaces spaces with underscores from the file names in the current directory
