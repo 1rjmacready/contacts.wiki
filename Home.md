@@ -5,7 +5,7 @@ I'll be building a spring boot app and documenting it so I can remember what I d
 #### My computer set-up
 
 * Mac OS Catalina
-* java version "1.8.0_171"
+* java version "1.8.0_171" (required for some client work)
 * IntelliJ IDEA 2020.3.2 (Ultimate Edition)
   * For gradle preferences
     * Build and run using IntelliJ IDEA
