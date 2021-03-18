@@ -34,7 +34,7 @@ The unit tests located in `src/test/java` are meant to run fast. We have one tes
 ##### [Wiremock](http://wiremock.org/)
 What if you make a rest call to a third party api? How can we make an integration test for this situation?
 * First let's create a [simple controller](https://github.com/1rjmacready/contacts/commit/7e8bd9e4e1431ae5047f9641865daebcaf694fd8) that makes a rest call to a [dummy api](http://dummy.restapiexample.com/)
-* The controller makes a call to `http://dummy.restapiexample.com/api/v1/employees` and the response is returned from the `employees` endpoint of our new controller. Note: this is a contrived example for a wiremock example.
+* The controller makes a call to `http://dummy.restapiexample.com/api/v1/employees` and the response is returned from the `employees` endpoint of our new controller. Note: this is a contrived example for a demonstrate wiremock.
 * Now lets record the call to `http://localhost:8080/api/v1/employees` by first downloading the standalone jar from wiremock.
 * Start-up the wiremock server: `java -jar  wiremock-standalone-2.27.2.jar --record-mappings --proxy-all="http://dummy.restapiexample.com"
 `
