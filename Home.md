@@ -31,6 +31,17 @@ The unit tests located in `src/test/java` are meant to run fast. We have one tes
 * Add the [rest-assured](https://github.com/rest-assured/rest-assured/wiki/GettingStarted) libraries to the project and write an integration test for the [GET /contacts](https://github.com/1rjmacready/contacts/commit/c4c7cb2ff0d58655e3b837b27df538be25cd4e46) endpoint. 
 * Add [tests](https://github.com/1rjmacready/contacts/commit/a037d467ca647893e119c975eae4a377183ab74c) for `GET /contacts/1`, 'POST /contacts' and `DELETE /contacts/5'. I added the `@Order` annotations so the test would run in order. The database is just spinning up once for this test and I want the 'getContacts' test to run when four records exist in the database. 
 
+##### [Wiremock](http://wiremock.org/)
+What if you make a rest call to a third party api? How can we make an integration test for this situation?
+* First let's create a [simple controller](https://github.com/1rjmacready/contacts/commit/7e8bd9e4e1431ae5047f9641865daebcaf694fd8) that makes a rest call to a [dummy api](http://dummy.restapiexample.com/)
+* The controller makes a call to `http://dummy.restapiexample.com/api/v1/employees` and the response is returned from the `employees` endpoint of our new controller. Note: this is a contrived example for a wiremock example.
+* Now lets record the call to `http://localhost:8080/api/v1/employees` by first downloading the standalone jar from wiremock.
+* Start-up the wiremock server: `java -jar  wiremock-standalone-2.27.2.jar --record-mappings --proxy-all="http://dummy.restapiexample.com"
+`
+* By default, the wirmock server is running on port 8080 so when we hit `http://localhost:8080/api/v1/employees` the request is proxied to `http://dummy.restapiexample.com/api/v1/employees' and two new directories were generated.
+  * mappings: when you call `/api/v1/employees` return the content referenced in the specified file in the `__files` directory
+  * __files: contains the content of the recorded requests.
+
 #### Health
 Programming by nature is a very inactive vocation. Take steps to get healthy and stay healthy. Here is a great [book](https://www.amazon.com/New-Fit-Fat-Covert-Bailey/dp/0395585643/ref=pd_lpo_14_img_1/139-5712436-8351666?_encoding=UTF8&pd_rd_i=0395585643&pd_rd_r=fff01c5b-838b-4662-83cc-cf85612ad60f&pd_rd_w=qQGwz&pd_rd_wg=KD5fw&pf_rd_p=16b28406-aa34-451d-8a2e-b3930ada000c&pf_rd_r=EBHW3JPF3704EBN984YC&psc=1&refRID=EBHW3JPF3704EBN984YC). The premise is using heart rate to gauge exercise effort. This book is ancient but still relevant. 
 
