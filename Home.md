@@ -42,7 +42,7 @@ What if you make a rest call to a third party api? How can we make an integratio
   * mappings: when you call `/api/v1/employees` return the content referenced in the specified file in the `__files` directory
   * __files: contains the content of the recorded requests.
 * Copy `__files` directory and [contents](https://github.com/1rjmacready/contacts/commit/24f658cd380df9442586f2289385460a2567f2e0) to the integration test `resources` folder. With JUnit4 I would have copied the `mapping` folder also but it appears that functionality is not working as it was before.
-* Added wiremock dependency and created test for the `/wageearners` [endpoint](https://github.com/1rjmacready/contacts/commit/12203ba0ddb40499355cfc782ed7c3c21769f45a).
+* Added wiremock dependency and created test for the `/wageearners` [endpoint](https://github.com/1rjmacready/contacts/commit/29168934ff31d4c6390dc50b889ad87ef3efff09).
 
   
 
