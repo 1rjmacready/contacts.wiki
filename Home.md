@@ -41,6 +41,10 @@ What if you make a rest call to a third party api? How can we make an integratio
 * By default, the wirmock server is running on port 8080 so when we hit `http://localhost:8080/api/v1/employees` the request is proxied to `http://dummy.restapiexample.com/api/v1/employees' and two new directories were generated.
   * mappings: when you call `/api/v1/employees` return the content referenced in the specified file in the `__files` directory
   * __files: contains the content of the recorded requests.
+* Copy `__files` directory and [contents](https://github.com/1rjmacready/contacts/commit/24f658cd380df9442586f2289385460a2567f2e0) to the integration test `resources` folder. With JUnit4 I would have copied the `mapping` folder also but it appears that functionality is not working as it was before.
+* Added wiremock dependency and created test for the `/wageearners` [endpoint](https://github.com/1rjmacready/contacts/commit/12203ba0ddb40499355cfc782ed7c3c21769f45a).
+
+  
 
 #### Health
 Programming by nature is a very inactive vocation. Take steps to get healthy and stay healthy. Here is a great [book](https://www.amazon.com/New-Fit-Fat-Covert-Bailey/dp/0395585643/ref=pd_lpo_14_img_1/139-5712436-8351666?_encoding=UTF8&pd_rd_i=0395585643&pd_rd_r=fff01c5b-838b-4662-83cc-cf85612ad60f&pd_rd_w=qQGwz&pd_rd_wg=KD5fw&pf_rd_p=16b28406-aa34-451d-8a2e-b3930ada000c&pf_rd_r=EBHW3JPF3704EBN984YC&psc=1&refRID=EBHW3JPF3704EBN984YC). The premise is using heart rate to gauge exercise effort. This book is ancient but still relevant. 
